@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Hinoko | Alpine Luxury Retreat</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">HINOKO</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#wellness">Wellness</a>
+        <a href="#experience">Experience</a>
+    </nav>
+
+    <a href="#" class="btn btn-small" onclick="openModal(event)">Reserve</a>
+</header>
+
+<section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <p class="eyebrow">Luxury Mountain Retreat</p>
+
+        <h1>
+            Discover Quiet Luxury
+            Above the Clouds
+        </h1>
+
+        <p class="hero-description">
+            Nestled among snow-covered peaks, Hotel Hinoko blends
+            contemporary alpine architecture with Japanese-inspired serenity,
+            creating an unforgettable mountain escape.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#" class="btn" onclick="openModal(event)">Book Your Stay</a>
+            <a href="#about" class="btn-outline">Explore</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <div class="container two-columns">
+
+        <div>
+            <span class="section-tag">ABOUT HINOKO</span>
+
+            <h2>
+                A sanctuary of warmth,
+                nature and design.
+            </h2>
+
+            <p>
+                Inspired by the Japanese concept of restorative calm,
+                Hotel Hinoko invites guests to reconnect with nature.
+                Floor-to-ceiling views, private terraces, natural stone,
+                warm timber interiors and thermal wellness experiences
+                create an atmosphere of understated elegance.
+            </p>
+
+            <p>
+                Whether arriving for skiing, relaxation, or a romantic
+                getaway, every detail is crafted to slow time and elevate
+                your stay.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Yakisugi wood exterior with modern Japanese architecture">
+        </div>
+
+    </div>
+</section>
+
+<section id="rooms" class="section rooms">
+    <div class="container">
+
+        <div class="section-header">
+            <span class="section-tag">ACCOMMODATIONS</span>
+            <h2>The Hinoko Room</h2>
+        </div>
+
+        <div class="room-showcase">
+            <div class="room-image">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1200&q=80" alt="Minimalist Japanese-inspired room with mountain views">
+            </div>
+
+            <div class="room-content">
+                <h3>A Singular Luxury Experience</h3>
+                <p>
+                    Every room at Hotel Hinoko is identical—a deliberate choice to ensure
+                    every guest experiences the same exceptional standard of luxury. No room
+                    categories, no compromises. Just one perfect sanctuary where Japanese
+                    minimalism meets Alpine grandeur.
+                </p>
+
+                <div class="room-features">
+                    <div class="feature">
+                        <h4>Panoramic Views</h4>
+                        <p>Floor-to-ceiling windows framing snow-capped peaks</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Hinoki Elements</h4>
+                        <p>Japanese cypress wood and traditional craftsmanship</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Private Onsen</h4>
+                        <p>Personal soaking tub with mountain vistas</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Alpine Comfort</h4>
+                        <p>Swiss precision heating and natural materials</p>
+                    </div>
+                </div>
+
+                <a href="#" class="btn" onclick="openModal(event)">Reserve Your Room</a>
+            </div>
+        </div>
+
+        <div class="room-gallery">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Hinoki wood interior with natural light">
+            <img src="https://images.unsplash.com/photo-1584622050111-993a426fbf0a?w=600&q=80" alt="Japanese-style soaking tub with alpine view">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80" alt="Minimalist bedroom with mountain panorama">
+        </div>
+    </div>
+</section>
+
+<section id="wellness" class="section wellness">
+    <div class="container wellness-grid">
+
+        <div>
+            <span class="section-tag">WELLNESS</span>
+
+            <h2>
+                Thermal pools,
+                mountain air,
+                complete restoration.
+            </h2>
+
+            <p>
+                Immerse yourself in heated outdoor pools overlooking the
+                surrounding peaks, unwind in our sauna rituals, and
+                experience treatments inspired by natural alpine elements.
+                Where Japanese onsen tradition meets Swiss thermal wellness.
+            </p>
+
+            <a href="#" class="btn" onclick="openModal(event)">Explore Wellness</a>
+        </div>
+
+        <div class="wellness-box">
+            <div>
+                <h3>Outdoor Thermal Pools</h3>
+                <p>Open year-round with panoramic mountain views.</p>
+            </div>
+
+            <div>
+                <h3>Sauna & Steam</h3>
+                <p>Designed for deep relaxation and recovery.</p>
+            </div>
+
+            <div>
+                <h3>Signature Treatments</h3>
+                <p>Personalized spa experiences inspired by nature.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="wellness-gallery">
+        <div class="wellness-gallery-item">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80" alt="Outdoor thermal pool with mountain view">
+            <div class="wellness-caption">
+                <h4>Alpine Onsen</h4>
+                <p>Heated pools with snow-capped peak views</p>
+            </div>
+        </div>
+
+        <div class="wellness-gallery-item">
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80" alt="Sauna interior with natural wood">
+            <div class="wellness-caption">
+                <h4>Hinoki Sauna</h4>
+                <p>Japanese cypress wood sauna experience</p>
+            </div>
+        </div>
+
+        <div class="wellness-gallery-item">
+            <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=800&q=80" alt="Spa treatment room">
+            <div class="wellness-caption">
+                <h4>Nature-Inspired Treatments</h4>
+                <p>Local alpine ingredients & techniques</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="section experience">
+    <div class="container">
+
+        <div class="section-header">
+            <span class="section-tag">EXPERIENCES</span>
+            <h2>Curated Alpine Adventures</h2>
+        </div>
+
+        <div class="experience-grid">
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&q=80" alt="Skiing in the Alps">
+                <h3>Ski & Snow</h3>
+                <p>Private guides, premium equipment and direct mountain access.</p>
+            </div>
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&q=80" alt="Japanese-inspired fine dining">
+                <h3>Fine Dining</h3>
+                <p>Seasonal tasting menus showcasing local ingredients with Japanese technique.</p>
+            </div>
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1501554728187-ce583db33af7?w=400&q=80" alt="Mountain hiking trail">
+                <h3>Nature Excursions</h3>
+                <p>Guided hikes, photography tours and scenic viewpoints.</p>
+            </div>
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=400&q=80" alt="Private spa retreat">
+                <h3>Private Retreats</h3>
+                <p>Tailored itineraries for couples, families and groups.</p>
+            </div>
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=80" alt="Zen meditation garden">
+                <h3>Zen Meditation</h3>
+                <p>Morning meditation sessions in our alpine zen garden.</p>
+            </div>
+
+            <div class="experience-item">
+                <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&q=80" alt="Traditional tea ceremony">
+                <h3>Tea Ceremony</h3>
+                <p>Authentic Japanese tea ceremonies with mountain views.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-content">
+
+        <div class="cta-text">
+            <span class="section-tag">PLAN YOUR ESCAPE</span>
+
+            <h2>
+                Reserve your stay at
+                Hotel Hinoko.
+            </h2>
+
+            <p>
+                Experience exceptional hospitality in one of the world's
+                most breathtaking mountain settings.
+            </p>
+
+            <a href="#" class="btn" onclick="openModal(event)">Check Availability</a>
+        </div>
+
+        <div class="cta-image">
+            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800&q=80" alt="Mountain sunset view from hotel terrace">
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container footer-content">
+
+        <div class="footer-brand">
+            <h3>Hotel Hinoko</h3>
+            <p>Alpine Luxury Retreat</p>
+        </div>
+
+        <div class="footer-contact">
+            <p>hello@hotelhinoko.com</p>
+            <p>+41 00 000 0000</p>
+        </div>
+
+        <div class="footer-image">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=300&q=80" alt="Mountain landscape">
+        </div>
+
+    </div>
+</footer>
+
+<!-- Reservation Modal -->
+<div id="reservationModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Reserve Your Stay</h2>
+            <span class="close" onclick="closeModal(event)">&times;</span>
+        </div>
+
+        <div class="modal-body">
+            <div class="form-group">
+                <label for="checkIn">Check-in Date</label>
+                <input type="date" id="checkIn" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label for="checkOut">Check-out Date</label>
+                <input type="date" id="checkOut" class="form-input">
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" class="form-input">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+
+            <div class="calendar-preview">
+                <h3>Available Dates</h3>
+                <div class="calendar-grid">
+                    <div class="calendar-day">1</div>
+                    <div class="calendar-day">2</div>
+                    <div class="calendar-day">3</div>
+                    <div class="calendar-day">4</div>
+                    <div class="calendar-day">5</div>
+                    <div class="calendar-day">6</div>
+                    <div class="calendar-day">7</div>
+                    <div class="calendar-day">8</div>
+                    <div class="calendar-day">9</div>
+                    <div class="calendar-day">10</div>
+                    <div class="calendar-day">11</div>
+                    <div class="calendar-day">12</div>
+                    <div class="calendar-day">13</div>
+                    <div class="calendar-day">14</div>
+                    <div class="calendar-day available">15</div>
+                    <div class="calendar-day available">16</div>
+                    <div class="calendar-day available">17</div>
+                    <div class="calendar-day available">18</div>
+                    <div class="calendar-day available">19</div>
+                    <div class="calendar-day available">20</div>
+                    <div class="calendar-day">21</div>
+                    <div class="calendar-day">22</div>
+                    <div class="calendar-day">23</div>
+                    <div class="calendar-day">24</div>
+                    <div class="calendar-day">25</div>
+                    <div class="calendar-day">26</div>
+                    <div class="calendar-day">27</div>
+                    <div class="calendar-day">28</div>
+                    <div class="calendar-day">29</div>
+                    <div class="calendar-day">30</div>
+                </div>
+                <div class="calendar-legend">
+                    <span class="legend-item"><span class="legend-color available"></span> Available</span>
+                    <span class="legend-item"><span class="legend-color unavailable"></span> Booked</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal-footer">
+            <button class="btn btn-secondary" onclick="closeModal(event)">Cancel</button>
+            <button class="btn" onclick="submitReservation(event)">Proceed to Booking</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal(event) {
+        event.preventDefault();
+        document.getElementById('reservationModal').style.display = 'flex';
+    }
+
+    function closeModal(event) {
+        event.preventDefault();
+        document.getElementById('reservationModal').style.display = 'none';
+    }
+
+    function submitReservation(event) {
+        event.preventDefault();
+        alert('This is a demo reservation system. No actual booking will be made.');
+        closeModal(event);
+    }
+
+    // Close modal when clicking outside
+    window.onclick = function(event) {
+        const modal = document.getElementById('reservationModal');
+        if (event.target == modal) {
+            modal.style.display = 'none';
+        }
+    }
+</script>
+
+</body>
+</html>
